@@ -4,6 +4,9 @@ services:
     container_name: wheelchair_intelligence_v3.4
     runtime: nvidia
     privileged: true
+    labels:
+      maintainer: "Kuldeep Gurjar kuldeeplakhansons@gmail.com"
+      description: "Wheelchair Intelligence v3.4 - SILICA Glass Detection ROS 2 Node"
     cap_add:
       - SYS_NICE
     ulimits:
